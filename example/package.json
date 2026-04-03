@@ -1,0 +1,20 @@
+{
+  "name": "capacitor-yandex-ads-example",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Example app for capacitor-yandex-ads",
+  "scripts": {
+    "cap:android": "cap open android",
+    "cap:ios": "cap open ios",
+    "cap:sync": "cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/ios": "^8.0.0",
+    "capacitor-yandex-ads": "file:../"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}

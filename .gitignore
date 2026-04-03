@@ -2,6 +2,11 @@
 dist
 node_modules
 
+# Yarn
+.yarn/
+.pnp.cjs
+.pnp.loader.mjs
+
 # iOS files
 Pods
 Podfile.lock
